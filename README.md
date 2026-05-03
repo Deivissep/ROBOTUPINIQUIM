@@ -1,4 +1,4 @@
-# Robô Tupiniquim
+# Robô Tupiniquim - Sequencial
 Projeto
 Desenvolvido durante o curso Fullstack da Academia do Programador
 
